@@ -11504,6 +11504,71 @@
      "tickets": 21
     }
    ]
+  },
+  {
+   "away": "LV",
+   "away_points": 16,
+   "home": "CLE",
+   "home_points": 13,
+   "is_final": 0,
+   "kickoff_utc": "2026-11-30T01:20:00+00:00",
+   "observed_at": "2026-11-30T00:45:55+00:00",
+   "sides": [
+    {
+     "line": 0.0,
+     "market": "moneyline",
+     "money": 74,
+     "num_bets": 88342,
+     "odds": 219,
+     "side": "away",
+     "tickets": 20
+    },
+    {
+     "line": 0.0,
+     "market": "moneyline",
+     "money": 26,
+     "num_bets": 88342,
+     "odds": -275,
+     "side": "home",
+     "tickets": 80
+    },
+    {
+     "line": 6.5,
+     "market": "spread",
+     "money": 68,
+     "num_bets": 88342,
+     "odds": -114,
+     "side": "away",
+     "tickets": 68
+    },
+    {
+     "line": -6.5,
+     "market": "spread",
+     "money": 32,
+     "num_bets": 88342,
+     "odds": -105,
+     "side": "home",
+     "tickets": 32
+    },
+    {
+     "line": 37.5,
+     "market": "total",
+     "money": 73,
+     "num_bets": 88342,
+     "odds": -102,
+     "side": "over",
+     "tickets": 78
+    },
+    {
+     "line": 37.5,
+     "market": "total",
+     "money": 27,
+     "num_bets": 88342,
+     "odds": -115,
+     "side": "under",
+     "tickets": 22
+    }
+   ]
   }
  ],
  "version": 1
