@@ -11569,6 +11569,71 @@
      "tickets": 22
     }
    ]
+  },
+  {
+   "away": "CAR",
+   "away_points": null,
+   "home": "TB",
+   "home_points": null,
+   "is_final": 0,
+   "kickoff_utc": "2026-12-01T01:15:00+00:00",
+   "observed_at": "2026-11-30T21:28:33+00:00",
+   "sides": [
+    {
+     "line": 0.0,
+     "market": "moneyline",
+     "money": 55,
+     "num_bets": 64825,
+     "odds": 155,
+     "side": "away",
+     "tickets": 32
+    },
+    {
+     "line": 0.0,
+     "market": "moneyline",
+     "money": 45,
+     "num_bets": 64825,
+     "odds": -189,
+     "side": "home",
+     "tickets": 68
+    },
+    {
+     "line": 3.5,
+     "market": "spread",
+     "money": 59,
+     "num_bets": 64825,
+     "odds": -116,
+     "side": "away",
+     "tickets": 64
+    },
+    {
+     "line": -3.5,
+     "market": "spread",
+     "money": 41,
+     "num_bets": 64825,
+     "odds": -100,
+     "side": "home",
+     "tickets": 36
+    },
+    {
+     "line": 43.5,
+     "market": "total",
+     "money": 75,
+     "num_bets": 64825,
+     "odds": -109,
+     "side": "over",
+     "tickets": 75
+    },
+    {
+     "line": 43.5,
+     "market": "total",
+     "money": 25,
+     "num_bets": 64825,
+     "odds": -110,
+     "side": "under",
+     "tickets": 25
+    }
+   ]
   }
  ],
  "version": 1
