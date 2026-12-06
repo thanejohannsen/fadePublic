@@ -11702,9 +11702,9 @@
   },
   {
    "away": "CIN",
-   "away_points": null,
+   "away_points": 10,
    "home": "CLE",
-   "home_points": null,
+   "home_points": 27,
    "is_final": 0,
    "kickoff_utc": "2026-12-06T18:00:00+00:00",
    "observed_at": "2026-12-06T17:55:36+00:00",
@@ -11767,9 +11767,9 @@
   },
   {
    "away": "DET",
-   "away_points": null,
+   "away_points": 20,
    "home": "ATL",
-   "home_points": null,
+   "home_points": 12,
    "is_final": 0,
    "kickoff_utc": "2026-12-06T18:00:00+00:00",
    "observed_at": "2026-12-06T17:55:36+00:00",
@@ -11832,9 +11832,9 @@
   },
   {
    "away": "GB",
-   "away_points": null,
+   "away_points": 33,
    "home": "NO",
-   "home_points": null,
+   "home_points": 20,
    "is_final": 0,
    "kickoff_utc": "2026-12-06T18:00:00+00:00",
    "observed_at": "2026-12-06T17:55:36+00:00",
@@ -11897,9 +11897,9 @@
   },
   {
    "away": "JAC",
-   "away_points": null,
+   "away_points": 9,
    "home": "CHI",
-   "home_points": null,
+   "home_points": 27,
    "is_final": 0,
    "kickoff_utc": "2026-12-06T18:00:00+00:00",
    "observed_at": "2026-12-06T17:55:36+00:00",
@@ -11962,9 +11962,9 @@
   },
   {
    "away": "LAC",
-   "away_points": null,
+   "away_points": 12,
    "home": "TB",
-   "home_points": null,
+   "home_points": 20,
    "is_final": 0,
    "kickoff_utc": "2026-12-06T18:00:00+00:00",
    "observed_at": "2026-12-06T17:55:36+00:00",
@@ -12027,9 +12027,9 @@
   },
   {
    "away": "SF",
-   "away_points": null,
+   "away_points": 33,
    "home": "NYG",
-   "home_points": null,
+   "home_points": 23,
    "is_final": 0,
    "kickoff_utc": "2026-12-06T18:00:00+00:00",
    "observed_at": "2026-12-06T17:55:36+00:00",
@@ -12092,9 +12092,9 @@
   },
   {
    "away": "WAS",
-   "away_points": null,
+   "away_points": 20,
    "home": "TEN",
-   "home_points": null,
+   "home_points": 27,
    "is_final": 0,
    "kickoff_utc": "2026-12-06T18:00:00+00:00",
    "observed_at": "2026-12-06T17:55:36+00:00",
@@ -12152,6 +12152,266 @@
      "odds": -109,
      "side": "under",
      "tickets": 33
+    }
+   ]
+  },
+  {
+   "away": "MIA",
+   "away_points": null,
+   "home": "DEN",
+   "home_points": null,
+   "is_final": 0,
+   "kickoff_utc": "2026-12-06T21:05:00+00:00",
+   "observed_at": "2026-12-06T18:37:30+00:00",
+   "sides": [
+    {
+     "line": 0.0,
+     "market": "moneyline",
+     "money": 18,
+     "num_bets": 45120,
+     "odds": 1050,
+     "side": "away",
+     "tickets": 3
+    },
+    {
+     "line": 0.0,
+     "market": "moneyline",
+     "money": 82,
+     "num_bets": 45120,
+     "odds": -2223,
+     "side": "home",
+     "tickets": 97
+    },
+    {
+     "line": 17.0,
+     "market": "spread",
+     "money": 31,
+     "num_bets": 45120,
+     "odds": -108,
+     "side": "away",
+     "tickets": 40
+    },
+    {
+     "line": -17.0,
+     "market": "spread",
+     "money": 69,
+     "num_bets": 45120,
+     "odds": -102,
+     "side": "home",
+     "tickets": 60
+    },
+    {
+     "line": 37.0,
+     "market": "total",
+     "money": 70,
+     "num_bets": 45120,
+     "odds": -114,
+     "side": "over",
+     "tickets": 74
+    },
+    {
+     "line": 37.0,
+     "market": "total",
+     "money": 30,
+     "num_bets": 45120,
+     "odds": -107,
+     "side": "under",
+     "tickets": 26
+    }
+   ]
+  },
+  {
+   "away": "PHI",
+   "away_points": null,
+   "home": "ARI",
+   "home_points": null,
+   "is_final": 0,
+   "kickoff_utc": "2026-12-06T21:05:00+00:00",
+   "observed_at": "2026-12-06T18:37:30+00:00",
+   "sides": [
+    {
+     "line": 0.0,
+     "market": "moneyline",
+     "money": 97,
+     "num_bets": 40813,
+     "odds": -210,
+     "side": "away",
+     "tickets": 92
+    },
+    {
+     "line": 0.0,
+     "market": "moneyline",
+     "money": 3,
+     "num_bets": 40813,
+     "odds": 175,
+     "side": "home",
+     "tickets": 8
+    },
+    {
+     "line": -3.5,
+     "market": "spread",
+     "money": 79,
+     "num_bets": 40813,
+     "odds": -117,
+     "side": "away",
+     "tickets": 74
+    },
+    {
+     "line": 3.5,
+     "market": "spread",
+     "money": 21,
+     "num_bets": 40813,
+     "odds": -103,
+     "side": "home",
+     "tickets": 26
+    },
+    {
+     "line": 38.5,
+     "market": "total",
+     "money": 79,
+     "num_bets": 40813,
+     "odds": -101,
+     "side": "over",
+     "tickets": 79
+    },
+    {
+     "line": 38.5,
+     "market": "total",
+     "money": 21,
+     "num_bets": 40813,
+     "odds": -114,
+     "side": "under",
+     "tickets": 21
+    }
+   ]
+  },
+  {
+   "away": "BUF",
+   "away_points": null,
+   "home": "NE",
+   "home_points": null,
+   "is_final": 0,
+   "kickoff_utc": "2026-12-06T21:25:00+00:00",
+   "observed_at": "2026-12-06T18:37:30+00:00",
+   "sides": [
+    {
+     "line": 0.0,
+     "market": "moneyline",
+     "money": 98,
+     "num_bets": 58474,
+     "odds": -450,
+     "side": "away",
+     "tickets": 96
+    },
+    {
+     "line": 0.0,
+     "market": "moneyline",
+     "money": 2,
+     "num_bets": 58474,
+     "odds": 350,
+     "side": "home",
+     "tickets": 4
+    },
+    {
+     "line": -8.5,
+     "market": "spread",
+     "money": 78,
+     "num_bets": 58474,
+     "odds": -105,
+     "side": "away",
+     "tickets": 75
+    },
+    {
+     "line": 8.5,
+     "market": "spread",
+     "money": 22,
+     "num_bets": 58474,
+     "odds": -111,
+     "side": "home",
+     "tickets": 25
+    },
+    {
+     "line": 44.5,
+     "market": "total",
+     "money": 80,
+     "num_bets": 58474,
+     "odds": -110,
+     "side": "over",
+     "tickets": 78
+    },
+    {
+     "line": 44.5,
+     "market": "total",
+     "money": 20,
+     "num_bets": 58474,
+     "odds": -109,
+     "side": "under",
+     "tickets": 22
+    }
+   ]
+  },
+  {
+   "away": "CAR",
+   "away_points": null,
+   "home": "MIN",
+   "home_points": null,
+   "is_final": 0,
+   "kickoff_utc": "2026-12-06T21:25:00+00:00",
+   "observed_at": "2026-12-06T18:37:30+00:00",
+   "sides": [
+    {
+     "line": 0.0,
+     "market": "moneyline",
+     "money": 10,
+     "num_bets": 50638,
+     "odds": 247,
+     "side": "away",
+     "tickets": 6
+    },
+    {
+     "line": 0.0,
+     "market": "moneyline",
+     "money": 90,
+     "num_bets": 50638,
+     "odds": -300,
+     "side": "home",
+     "tickets": 94
+    },
+    {
+     "line": 7.0,
+     "market": "spread",
+     "money": 52,
+     "num_bets": 50638,
+     "odds": -110,
+     "side": "away",
+     "tickets": 51
+    },
+    {
+     "line": -7.0,
+     "market": "spread",
+     "money": 48,
+     "num_bets": 50638,
+     "odds": -109,
+     "side": "home",
+     "tickets": 49
+    },
+    {
+     "line": 44.5,
+     "market": "total",
+     "money": 63,
+     "num_bets": 50638,
+     "odds": -110,
+     "side": "over",
+     "tickets": 64
+    },
+    {
+     "line": 44.5,
+     "market": "total",
+     "money": 37,
+     "num_bets": 50638,
+     "odds": -109,
+     "side": "under",
+     "tickets": 36
     }
    ]
   }
