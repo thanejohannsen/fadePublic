@@ -12417,9 +12417,9 @@
   },
   {
    "away": "HOU",
-   "away_points": null,
+   "away_points": 10,
    "home": "PIT",
-   "home_points": null,
+   "home_points": 13,
    "is_final": 0,
    "kickoff_utc": "2026-12-07T01:20:00+00:00",
    "observed_at": "2026-12-07T00:37:42+00:00",
