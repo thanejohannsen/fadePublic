@@ -12479,6 +12479,71 @@
      "tickets": 27
     }
    ]
+  },
+  {
+   "away": "DAL",
+   "away_points": 10,
+   "home": "SEA",
+   "home_points": 36,
+   "is_final": 0,
+   "kickoff_utc": "2026-12-08T01:15:00+00:00",
+   "observed_at": "2026-12-07T15:15:35+00:00",
+   "sides": [
+    {
+     "line": 0.0,
+     "market": "moneyline",
+     "money": 40,
+     "num_bets": 39097,
+     "odds": 225,
+     "side": "away",
+     "tickets": 16
+    },
+    {
+     "line": 0.0,
+     "market": "moneyline",
+     "money": 60,
+     "num_bets": 39097,
+     "odds": -283,
+     "side": "home",
+     "tickets": 84
+    },
+    {
+     "line": 6.5,
+     "market": "spread",
+     "money": 50,
+     "num_bets": 39097,
+     "odds": -111,
+     "side": "away",
+     "tickets": 64
+    },
+    {
+     "line": -6.5,
+     "market": "spread",
+     "money": 50,
+     "num_bets": 39097,
+     "odds": -107,
+     "side": "home",
+     "tickets": 36
+    },
+    {
+     "line": 51.5,
+     "market": "total",
+     "money": 72,
+     "num_bets": 39097,
+     "odds": -110,
+     "side": "over",
+     "tickets": 73
+    },
+    {
+     "line": 51.5,
+     "market": "total",
+     "money": 28,
+     "num_bets": 39097,
+     "odds": -110,
+     "side": "under",
+     "tickets": 27
+    }
+   ]
   }
  ],
  "version": 1
