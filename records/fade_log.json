@@ -13392,9 +13392,9 @@
   },
   {
    "away": "BUF",
-   "away_points": null,
+   "away_points": 40,
    "home": "GB",
-   "home_points": null,
+   "home_points": 37,
    "is_final": 0,
    "kickoff_utc": "2026-12-14T01:20:00+00:00",
    "observed_at": "2026-12-13T23:45:25+00:00",
