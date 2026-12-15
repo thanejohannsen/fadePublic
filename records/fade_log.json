@@ -13454,6 +13454,71 @@
      "tickets": 36
     }
    ]
+  },
+  {
+   "away": "PIT",
+   "away_points": null,
+   "home": "JAC",
+   "home_points": null,
+   "is_final": 0,
+   "kickoff_utc": "2026-12-15T01:15:00+00:00",
+   "observed_at": "2026-12-14T13:59:18+00:00",
+   "sides": [
+    {
+     "line": 0.0,
+     "market": "moneyline",
+     "money": 27,
+     "num_bets": 34437,
+     "odds": 230,
+     "side": "away",
+     "tickets": 13
+    },
+    {
+     "line": 0.0,
+     "market": "moneyline",
+     "money": 73,
+     "num_bets": 34437,
+     "odds": -286,
+     "side": "home",
+     "tickets": 87
+    },
+    {
+     "line": 6.0,
+     "market": "spread",
+     "money": 37,
+     "num_bets": 34437,
+     "odds": -110,
+     "side": "away",
+     "tickets": 44
+    },
+    {
+     "line": -6.0,
+     "market": "spread",
+     "money": 63,
+     "num_bets": 34437,
+     "odds": -110,
+     "side": "home",
+     "tickets": 56
+    },
+    {
+     "line": 37.5,
+     "market": "total",
+     "money": 64,
+     "num_bets": 34437,
+     "odds": -110,
+     "side": "over",
+     "tickets": 76
+    },
+    {
+     "line": 37.5,
+     "market": "total",
+     "money": 36,
+     "num_bets": 34437,
+     "odds": -110,
+     "side": "under",
+     "tickets": 24
+    }
+   ]
   }
  ],
  "version": 1
