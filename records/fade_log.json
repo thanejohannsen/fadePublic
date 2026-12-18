@@ -13519,6 +13519,71 @@
      "tickets": 24
     }
    ]
+  },
+  {
+   "away": "SF",
+   "away_points": null,
+   "home": "LAC",
+   "home_points": null,
+   "is_final": 0,
+   "kickoff_utc": "2026-12-18T01:15:00+00:00",
+   "observed_at": "2026-12-17T23:37:23+00:00",
+   "sides": [
+    {
+     "line": 0.0,
+     "market": "moneyline",
+     "money": 84,
+     "num_bets": 100050,
+     "odds": -572,
+     "side": "away",
+     "tickets": 95
+    },
+    {
+     "line": 0.0,
+     "market": "moneyline",
+     "money": 16,
+     "num_bets": 100050,
+     "odds": 425,
+     "side": "home",
+     "tickets": 5
+    },
+    {
+     "line": -10.0,
+     "market": "spread",
+     "money": 68,
+     "num_bets": 100050,
+     "odds": -107,
+     "side": "away",
+     "tickets": 80
+    },
+    {
+     "line": 10.0,
+     "market": "spread",
+     "money": 32,
+     "num_bets": 100050,
+     "odds": -110,
+     "side": "home",
+     "tickets": 20
+    },
+    {
+     "line": 50.5,
+     "market": "total",
+     "money": 74,
+     "num_bets": 100050,
+     "odds": -117,
+     "side": "over",
+     "tickets": 73
+    },
+    {
+     "line": 50.5,
+     "market": "total",
+     "money": 26,
+     "num_bets": 100050,
+     "odds": -105,
+     "side": "under",
+     "tickets": 27
+    }
+   ]
   }
  ],
  "version": 1
