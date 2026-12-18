@@ -13522,9 +13522,9 @@
   },
   {
    "away": "SF",
-   "away_points": null,
+   "away_points": 31,
    "home": "LAC",
-   "home_points": null,
+   "home_points": 21,
    "is_final": 0,
    "kickoff_utc": "2026-12-18T01:15:00+00:00",
    "observed_at": "2026-12-17T23:37:23+00:00",
