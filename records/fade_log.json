@@ -13584,6 +13584,71 @@
      "tickets": 27
     }
    ]
+  },
+  {
+   "away": "SEA",
+   "away_points": null,
+   "home": "PHI",
+   "home_points": null,
+   "is_final": 0,
+   "kickoff_utc": "2026-12-19T22:00:00+00:00",
+   "observed_at": "2026-12-19T21:14:44+00:00",
+   "sides": [
+    {
+     "line": 0.0,
+     "market": "moneyline",
+     "money": 73,
+     "num_bets": 71585,
+     "odds": -760,
+     "side": "away",
+     "tickets": 96
+    },
+    {
+     "line": 0.0,
+     "market": "moneyline",
+     "money": 27,
+     "num_bets": 71585,
+     "odds": 515,
+     "side": "home",
+     "tickets": 4
+    },
+    {
+     "line": -11.5,
+     "market": "spread",
+     "money": 91,
+     "num_bets": 71585,
+     "odds": -110,
+     "side": "away",
+     "tickets": 88
+    },
+    {
+     "line": 11.5,
+     "market": "spread",
+     "money": 9,
+     "num_bets": 71585,
+     "odds": -110,
+     "side": "home",
+     "tickets": 12
+    },
+    {
+     "line": 40.5,
+     "market": "total",
+     "money": 80,
+     "num_bets": 71585,
+     "odds": -105,
+     "side": "over",
+     "tickets": 82
+    },
+    {
+     "line": 40.5,
+     "market": "total",
+     "money": 20,
+     "num_bets": 71585,
+     "odds": -110,
+     "side": "under",
+     "tickets": 18
+    }
+   ]
   }
  ],
  "version": 1
