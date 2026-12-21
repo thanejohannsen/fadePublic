@@ -14237,9 +14237,9 @@
   },
   {
    "away": "NYJ",
-   "away_points": null,
+   "away_points": 35,
    "home": "ARI",
-   "home_points": null,
+   "home_points": 14,
    "is_final": 0,
    "kickoff_utc": "2026-12-20T21:05:00+00:00",
    "observed_at": "2026-12-20T20:02:48+00:00",
@@ -14302,9 +14302,9 @@
   },
   {
    "away": "DAL",
-   "away_points": null,
+   "away_points": 23,
    "home": "LA",
-   "home_points": null,
+   "home_points": 30,
    "is_final": 0,
    "kickoff_utc": "2026-12-20T21:25:00+00:00",
    "observed_at": "2026-12-20T20:02:48+00:00",
@@ -14367,9 +14367,9 @@
   },
   {
    "away": "DEN",
-   "away_points": null,
+   "away_points": 31,
    "home": "LV",
-   "home_points": null,
+   "home_points": 30,
    "is_final": 0,
    "kickoff_utc": "2026-12-20T21:25:00+00:00",
    "observed_at": "2026-12-20T20:02:48+00:00",
@@ -14427,6 +14427,71 @@
      "odds": -114,
      "side": "under",
      "tickets": 25
+    }
+   ]
+  },
+  {
+   "away": "DET",
+   "away_points": null,
+   "home": "MIN",
+   "home_points": null,
+   "is_final": 0,
+   "kickoff_utc": "2026-12-21T01:20:00+00:00",
+   "observed_at": "2026-12-20T23:31:53+00:00",
+   "sides": [
+    {
+     "line": 0.0,
+     "market": "moneyline",
+     "money": 87,
+     "num_bets": 79991,
+     "odds": 161,
+     "side": "away",
+     "tickets": 37
+    },
+    {
+     "line": 0.0,
+     "market": "moneyline",
+     "money": 13,
+     "num_bets": 79991,
+     "odds": -192,
+     "side": "home",
+     "tickets": 63
+    },
+    {
+     "line": 3.5,
+     "market": "spread",
+     "money": 79,
+     "num_bets": 79991,
+     "odds": -111,
+     "side": "away",
+     "tickets": 77
+    },
+    {
+     "line": -3.5,
+     "market": "spread",
+     "money": 21,
+     "num_bets": 79991,
+     "odds": -109,
+     "side": "home",
+     "tickets": 23
+    },
+    {
+     "line": 46.5,
+     "market": "total",
+     "money": 74,
+     "num_bets": 79991,
+     "odds": -112,
+     "side": "over",
+     "tickets": 72
+    },
+    {
+     "line": 46.5,
+     "market": "total",
+     "money": 26,
+     "num_bets": 79991,
+     "odds": -105,
+     "side": "under",
+     "tickets": 28
     }
    ]
   }
