@@ -14562,9 +14562,9 @@
   },
   {
    "away": "HOU",
-   "away_points": null,
+   "away_points": 17,
    "home": "PHI",
-   "home_points": null,
+   "home_points": 13,
    "is_final": 0,
    "kickoff_utc": "2026-12-25T01:15:00+00:00",
    "observed_at": "2026-12-25T00:13:34+00:00",
