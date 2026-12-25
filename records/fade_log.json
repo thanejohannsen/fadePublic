@@ -14627,9 +14627,9 @@
   },
   {
    "away": "GB",
-   "away_points": null,
+   "away_points": 19,
    "home": "CHI",
-   "home_points": null,
+   "home_points": 21,
    "is_final": 0,
    "kickoff_utc": "2026-12-25T18:00:00+00:00",
    "observed_at": "2026-12-25T13:42:38+00:00",
@@ -14687,6 +14687,71 @@
      "odds": -108,
      "side": "under",
      "tickets": 16
+    }
+   ]
+  },
+  {
+   "away": "BUF",
+   "away_points": null,
+   "home": "DEN",
+   "home_points": null,
+   "is_final": 0,
+   "kickoff_utc": "2026-12-25T21:30:00+00:00",
+   "observed_at": "2026-12-25T19:48:59+00:00",
+   "sides": [
+    {
+     "line": 0.0,
+     "market": "moneyline",
+     "money": 89,
+     "num_bets": 128070,
+     "odds": -172,
+     "side": "away",
+     "tickets": 85
+    },
+    {
+     "line": 0.0,
+     "market": "moneyline",
+     "money": 11,
+     "num_bets": 128070,
+     "odds": 144,
+     "side": "home",
+     "tickets": 15
+    },
+    {
+     "line": -3.0,
+     "market": "spread",
+     "money": 39,
+     "num_bets": 128070,
+     "odds": -110,
+     "side": "away",
+     "tickets": 51
+    },
+    {
+     "line": 3.0,
+     "market": "spread",
+     "money": 61,
+     "num_bets": 128070,
+     "odds": -108,
+     "side": "home",
+     "tickets": 49
+    },
+    {
+     "line": 53.0,
+     "market": "total",
+     "money": 77,
+     "num_bets": 128070,
+     "odds": -108,
+     "side": "over",
+     "tickets": 75
+    },
+    {
+     "line": 53.0,
+     "market": "total",
+     "money": 23,
+     "num_bets": 128070,
+     "odds": -110,
+     "side": "under",
+     "tickets": 25
     }
    ]
   }
