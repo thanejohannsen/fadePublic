@@ -14887,9 +14887,9 @@
   },
   {
    "away": "WAS",
-   "away_points": null,
+   "away_points": 17,
    "home": "MIN",
-   "home_points": null,
+   "home_points": 10,
    "is_final": 0,
    "kickoff_utc": "2026-12-27T01:00:00+00:00",
    "observed_at": "2026-12-26T23:39:25+00:00",
