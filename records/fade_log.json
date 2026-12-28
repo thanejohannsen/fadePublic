@@ -15342,9 +15342,9 @@
   },
   {
    "away": "TEN",
-   "away_points": null,
+   "away_points": 10,
    "home": "LV",
-   "home_points": null,
+   "home_points": 16,
    "is_final": 0,
    "kickoff_utc": "2026-12-27T21:05:00+00:00",
    "observed_at": "2026-12-27T18:51:45+00:00",
@@ -15407,9 +15407,9 @@
   },
   {
    "away": "SF",
-   "away_points": null,
+   "away_points": 9,
    "home": "KC",
-   "home_points": null,
+   "home_points": 20,
    "is_final": 0,
    "kickoff_utc": "2026-12-27T21:25:00+00:00",
    "observed_at": "2026-12-27T21:09:38+00:00",
