@@ -15599,6 +15599,71 @@
      "tickets": 45
     }
    ]
+  },
+  {
+   "away": "BAL",
+   "away_points": null,
+   "home": "CIN",
+   "home_points": null,
+   "is_final": 0,
+   "kickoff_utc": "2027-01-01T01:15:00+00:00",
+   "observed_at": "2026-12-31T23:34:31+00:00",
+   "sides": [
+    {
+     "line": 0.0,
+     "market": "moneyline",
+     "money": 42,
+     "num_bets": 88746,
+     "odds": 450,
+     "side": "away",
+     "tickets": 5
+    },
+    {
+     "line": 0.0,
+     "market": "moneyline",
+     "money": 58,
+     "num_bets": 88746,
+     "odds": -610,
+     "side": "home",
+     "tickets": 95
+    },
+    {
+     "line": 11.0,
+     "market": "spread",
+     "money": 35,
+     "num_bets": 88746,
+     "odds": -105,
+     "side": "away",
+     "tickets": 35
+    },
+    {
+     "line": -11.0,
+     "market": "spread",
+     "money": 65,
+     "num_bets": 88746,
+     "odds": -105,
+     "side": "home",
+     "tickets": 65
+    },
+    {
+     "line": 51.5,
+     "market": "total",
+     "money": 56,
+     "num_bets": 88746,
+     "odds": -110,
+     "side": "over",
+     "tickets": 47
+    },
+    {
+     "line": 51.5,
+     "market": "total",
+     "money": 44,
+     "num_bets": 88746,
+     "odds": -109,
+     "side": "under",
+     "tickets": 53
+    }
+   ]
   }
  ],
  "version": 1
