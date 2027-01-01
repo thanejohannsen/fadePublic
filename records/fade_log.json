@@ -15602,9 +15602,9 @@
   },
   {
    "away": "BAL",
-   "away_points": null,
+   "away_points": 30,
    "home": "CIN",
-   "home_points": null,
+   "home_points": 37,
    "is_final": 0,
    "kickoff_utc": "2027-01-01T01:15:00+00:00",
    "observed_at": "2026-12-31T23:34:31+00:00",
